@@ -1,0 +1,134 @@
+BITÁCORA DE LA SIMULACIÓN HOSPITALARIA
+Inicio de la simulación: 29/11/2026 20:37:35
+Fin de la simulación:    29/11/2026 20:37:42
+Total de acontecimientos: 128
+
+ACONTECIMIENTOS (en el orden en que ocurrieron)
+[20:37:35.684] INICIO DE LA SIMULACIÓN | Hospital General POO
+[20:37:35.713] REGISTRO | Médicos: 4 | Enfermeros: 6 | Pacientes: 17
+[20:37:35.715] ASIGNACIÓN              | Paciente: Torres Ana | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:35.715] ASIGNACIÓN              | Paciente: Gómez Luis | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:35.716] ASIGNACIÓN              | Paciente: Díaz María | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:35.717] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Ruiz ya tiene 3 pacientes; no se puede asignar a Ríos Pedro.
+[20:37:35.717] ASIGNACIÓN              | Paciente: Ríos Pedro | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:35.717] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Ruiz ya tiene 3 pacientes; no se puede asignar a Núñez Sofía.
+[20:37:35.718] ASIGNACIÓN              | Paciente: Núñez Sofía | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:35.719] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Ruiz ya tiene 3 pacientes; no se puede asignar a Vega Jorge.
+[20:37:35.719] ASIGNACIÓN              | Paciente: Vega Jorge | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:35.719] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Ruiz ya tiene 3 pacientes; no se puede asignar a Soto Elena.
+[20:37:35.719] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Mora ya tiene 3 pacientes; no se puede asignar a Soto Elena.
+[20:37:35.720] ASIGNACIÓN              | Paciente: Soto Elena | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:35.721] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Ruiz ya tiene 3 pacientes; no se puede asignar a Cruz Raúl.
+[20:37:35.721] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Mora ya tiene 3 pacientes; no se puede asignar a Cruz Raúl.
+[20:37:35.721] ASIGNACIÓN              | Paciente: Cruz Raúl | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:35.722] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Ruiz ya tiene 3 pacientes; no se puede asignar a Mena Carla.
+[20:37:35.722] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Mora ya tiene 3 pacientes; no se puede asignar a Mena Carla.
+[20:37:35.722] ASIGNACIÓN              | Paciente: Mena Carla | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:35.726] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Ruiz ya tiene 3 pacientes; no se puede asignar a Paz Diego.
+[20:37:35.726] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Mora ya tiene 3 pacientes; no se puede asignar a Paz Diego.
+[20:37:35.726] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Pérez ya tiene 3 pacientes; no se puede asignar a Paz Diego.
+[20:37:35.727] ASIGNACIÓN              | Paciente: Paz Diego | Médico: Dr. Hernández | Enfermero: Jefa Campos
+[20:37:35.727] ASIGNACIÓN RECHAZADA    | El médico Dr. Hernández ya tiene 10 pacientes; no se puede asignar a Ortiz Lucía.
+[20:37:35.728] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Ruiz ya tiene 3 pacientes; no se puede asignar a Ortiz Lucía.
+[20:37:35.729] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Mora ya tiene 3 pacientes; no se puede asignar a Ortiz Lucía.
+[20:37:35.729] ASIGNACIÓN RECHAZADA    | El enfermero Enf. Pérez ya tiene 3 pacientes; no se puede asignar a Ortiz Lucía.
+[20:37:35.729] ASIGNACIÓN              | Paciente: Ortiz Lucía | Médico: Dra. Salinas | Enfermero: Jefa Campos
+[20:37:35.733] ASIGNACIÓN              | Paciente: Bravo Iván | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:35.733] ASIGNACIÓN              | Paciente: Lara Rosa | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:35.734] ASIGNACIÓN              | Paciente: Peña Hugo | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:35.735] ASIGNACIÓN              | Paciente: Rojas Mía | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:35.736] ASIGNACIÓN              | Paciente: Salas Leo | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:35.737] ASIGNACIÓN              | Paciente: Ibarra Nora | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:35.738] ASIGNACIONES RECHAZADAS POR ESPECIALIDAD (EspecialidadNoCoincideException atendidas): 42
+[20:37:35.749] SUPERVISIÓN             | Supervisión del equipo de Jefa Campos (área: Urgencias):
+[20:37:35.749] SUPERVISIÓN             | 1. Enf. Ruiz (Enfermero general) - pacientes: 3/3  <- CARGA COMPLETA
+[20:37:35.749] SUPERVISIÓN             | 2. Enf. Mora (Enfermero general) - pacientes: 3/3  <- CARGA COMPLETA
+[20:37:35.749] SUPERVISIÓN             | 3. Enf. Pérez (Enfermero general) - pacientes: 3/3  <- CARGA COMPLETA
+[20:37:35.756] INICIO DE LA ATENCIÓN | Hilos en ejecución: 21
+[20:37:35.760] INICIO DE CONSULTA     | Paciente: Ortiz Lucía | Médico: Dra. Salinas | Enfermero: Jefa Campos
+[20:37:35.761] INICIO DE CONSULTA     | Paciente: Torres Ana | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:35.764] INICIO DE CONSULTA     | Paciente: Bravo Iván | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:35.766] INICIO DE CONSULTA     | Paciente: Rojas Mía | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:36.164] FIN DE CONSULTA        | Paciente: Rojas Mía | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:36.211] INICIO DE TRATAMIENTO  | Paciente: Rojas Mía | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:36.316] INICIO DE CONSULTA     | Paciente: Salas Leo | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:36.331] FIN DE CONSULTA        | Paciente: Ortiz Lucía | Médico: Dra. Salinas | Enfermero: Jefa Campos
+[20:37:36.347] FIN DE CONSULTA        | Paciente: Bravo Iván | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:36.388] INICIO DE CONSULTA     | Paciente: Lara Rosa | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:36.405] INICIO DE TRATAMIENTO  | Paciente: Bravo Iván | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:36.407] INICIO DE TRATAMIENTO  | Paciente: Ortiz Lucía | Médico: Dra. Salinas | Enfermero: Jefa Campos
+[20:37:36.502] FIN DE CONSULTA        | Paciente: Torres Ana | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:36.502] INICIO DE CONSULTA     | Paciente: Gómez Luis | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:36.503] INICIO DE TRATAMIENTO  | Paciente: Torres Ana | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:36.876] FIN DE CONSULTA        | Paciente: Salas Leo | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:36.876] INICIO DE CONSULTA     | Paciente: Ibarra Nora | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:36.877] INICIO DE TRATAMIENTO  | Paciente: Salas Leo | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:36.927] FIN DE TRATAMIENTO     | Paciente: Torres Ana | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:37.039] FIN DE CONSULTA        | Paciente: Gómez Luis | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:37.039] INICIO DE CONSULTA     | Paciente: Díaz María | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:37.040] INICIO DE TRATAMIENTO  | Paciente: Gómez Luis | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:37.075] FIN DE TRATAMIENTO     | Paciente: Ortiz Lucía | Médico: Dra. Salinas | Enfermero: Jefa Campos
+[20:37:37.108] FIN DE CONSULTA        | Paciente: Lara Rosa | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:37.109] INICIO DE CONSULTA     | Paciente: Peña Hugo | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:37.110] INICIO DE TRATAMIENTO  | Paciente: Lara Rosa | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:37.195] FIN DE TRATAMIENTO     | Paciente: Rojas Mía | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:37.218] FIN DE TRATAMIENTO     | Paciente: Bravo Iván | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:37.257] FIN DE CONSULTA        | Paciente: Ibarra Nora | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:37.258] INICIO DE TRATAMIENTO  | Paciente: Ibarra Nora | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:37.363] FIN DE TRATAMIENTO     | Paciente: Salas Leo | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:37.585] FIN DE TRATAMIENTO     | Paciente: Lara Rosa | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:37.631] FIN DE CONSULTA        | Paciente: Peña Hugo | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:37.643] INICIO DE TRATAMIENTO  | Paciente: Peña Hugo | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:37.832] FIN DE CONSULTA        | Paciente: Díaz María | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:37.832] INICIO DE CONSULTA     | Paciente: Ríos Pedro | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:37.832] INICIO DE TRATAMIENTO  | Paciente: Díaz María | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:38.022] FIN DE TRATAMIENTO     | Paciente: Gómez Luis | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:38.187] FIN DE TRATAMIENTO     | Paciente: Ibarra Nora | Médico: Dra. Ortega | Enfermero: Enf. Luna
+[20:37:38.356] FIN DE CONSULTA        | Paciente: Ríos Pedro | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:38.356] INICIO DE CONSULTA     | Paciente: Núñez Sofía | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:38.357] INICIO DE TRATAMIENTO  | Paciente: Ríos Pedro | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:38.564] FIN DE TRATAMIENTO     | Paciente: Peña Hugo | Médico: Dr. Vargas | Enfermero: Enf. Reyes
+[20:37:38.627] FIN DE TRATAMIENTO     | Paciente: Díaz María | Médico: Dr. Hernández | Enfermero: Enf. Ruiz
+[20:37:38.940] FIN DE TRATAMIENTO     | Paciente: Ríos Pedro | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:39.063] FIN DE CONSULTA        | Paciente: Núñez Sofía | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:39.064] INICIO DE CONSULTA     | Paciente: Vega Jorge | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:39.064] INICIO DE TRATAMIENTO  | Paciente: Núñez Sofía | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:39.671] FIN DE CONSULTA        | Paciente: Vega Jorge | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:39.674] INICIO DE TRATAMIENTO  | Paciente: Vega Jorge | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:39.676] INICIO DE CONSULTA     | Paciente: Soto Elena | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:39.738] FIN DE TRATAMIENTO     | Paciente: Núñez Sofía | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:40.182] FIN DE CONSULTA        | Paciente: Soto Elena | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:40.184] INICIO DE CONSULTA     | Paciente: Cruz Raúl | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:40.190] INICIO DE TRATAMIENTO  | Paciente: Soto Elena | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:40.506] FIN DE TRATAMIENTO     | Paciente: Vega Jorge | Médico: Dr. Hernández | Enfermero: Enf. Mora
+[20:37:40.685] FIN DE CONSULTA        | Paciente: Cruz Raúl | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:40.686] INICIO DE TRATAMIENTO  | Paciente: Cruz Raúl | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:40.686] INICIO DE CONSULTA     | Paciente: Mena Carla | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:41.016] FIN DE TRATAMIENTO     | Paciente: Soto Elena | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:41.121] FIN DE CONSULTA        | Paciente: Mena Carla | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:41.122] INICIO DE CONSULTA     | Paciente: Paz Diego | Médico: Dr. Hernández | Enfermero: Jefa Campos
+[20:37:41.122] INICIO DE TRATAMIENTO  | Paciente: Mena Carla | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:41.493] FIN DE TRATAMIENTO     | Paciente: Cruz Raúl | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:41.516] FIN DE CONSULTA        | Paciente: Paz Diego | Médico: Dr. Hernández | Enfermero: Jefa Campos
+[20:37:41.516] INICIO DE TRATAMIENTO  | Paciente: Paz Diego | Médico: Dr. Hernández | Enfermero: Jefa Campos
+[20:37:41.886] FIN DE TRATAMIENTO     | Paciente: Mena Carla | Médico: Dr. Hernández | Enfermero: Enf. Pérez
+[20:37:42.369] FIN DE TRATAMIENTO     | Paciente: Paz Diego | Médico: Dr. Hernández | Enfermero: Jefa Campos
+[20:37:42.372] RESUMEN | Pacientes atendidos: 17 de 17
+[20:37:42.373] RESUMEN | Paciente: Torres Ana | Médico: Dr. Hernández | Enfermero: Enf. Ruiz | Paciente general | Estado: Atendido
+[20:37:42.373] RESUMEN | Paciente: Gómez Luis | Médico: Dr. Hernández | Enfermero: Enf. Ruiz | Paciente general | Estado: Atendido
+[20:37:42.373] RESUMEN | Paciente: Díaz María | Médico: Dr. Hernández | Enfermero: Enf. Ruiz | Paciente general | Estado: Atendido
+[20:37:42.373] RESUMEN | Paciente: Ríos Pedro | Médico: Dr. Hernández | Enfermero: Enf. Mora | Paciente general | Estado: Atendido
+[20:37:42.373] RESUMEN | Paciente: Núñez Sofía | Médico: Dr. Hernández | Enfermero: Enf. Mora | Paciente general | Estado: Atendido
+[20:37:42.373] RESUMEN | Paciente: Vega Jorge | Médico: Dr. Hernández | Enfermero: Enf. Mora | Paciente general | Estado: Atendido
+[20:37:42.373] RESUMEN | Paciente: Soto Elena | Médico: Dr. Hernández | Enfermero: Enf. Pérez | Paciente general | Estado: Atendido
+[20:37:42.374] RESUMEN | Paciente: Cruz Raúl | Médico: Dr. Hernández | Enfermero: Enf. Pérez | Paciente general | Estado: Atendido
+[20:37:42.374] RESUMEN | Paciente: Mena Carla | Médico: Dr. Hernández | Enfermero: Enf. Pérez | Paciente general | Estado: Atendido
+[20:37:42.375] RESUMEN | Paciente: Paz Diego | Médico: Dr. Hernández | Enfermero: Jefa Campos | Paciente general | Estado: Atendido
+[20:37:42.375] RESUMEN | Paciente: Ortiz Lucía | Médico: Dra. Salinas | Enfermero: Jefa Campos | Paciente general | Estado: Atendido
+[20:37:42.375] RESUMEN | Paciente: Bravo Iván | Médico: Dr. Vargas | Enfermero: Enf. Reyes | Paciente de especialidad | Estado: Atendido
+[20:37:42.375] RESUMEN | Paciente: Lara Rosa | Médico: Dr. Vargas | Enfermero: Enf. Reyes | Paciente de especialidad | Estado: Atendido
+[20:37:42.375] RESUMEN | Paciente: Peña Hugo | Médico: Dr. Vargas | Enfermero: Enf. Reyes | Paciente de especialidad | Estado: Atendido
+[20:37:42.375] RESUMEN | Paciente: Rojas Mía | Médico: Dra. Ortega | Enfermero: Enf. Luna | Paciente de especialidad | Estado: Atendido
+[20:37:42.375] RESUMEN | Paciente: Salas Leo | Médico: Dra. Ortega | Enfermero: Enf. Luna | Paciente de especialidad | Estado: Atendido
+[20:37:42.375] RESUMEN | Paciente: Ibarra Nora | Médico: Dra. Ortega | Enfermero: Enf. Luna | Paciente de especialidad | Estado: Atendido
+[20:37:42.384] FIN DE LA SIMULACIÓN | Todos los pacientes concluyeron su atención
